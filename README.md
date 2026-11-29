@@ -41,8 +41,8 @@ $ cat about.txt
 
 ```text
 ┌───────────────────┬───────────────────┐
-│ repos       54    │ followers   15    │
-│ stars       8     │ following   15    │
+│ repos       40    │ followers   15    │
+│ stars       7     │ following   15    │
 │ on GitHub   2.3y  │ updated  11-29    │
 └───────────────────┴───────────────────┘
 ```
@@ -50,12 +50,12 @@ $ cat about.txt
 ### `$ github --languages`
 
 ```text
-Python            ████░░░░░░░░░░░░░░░░░░░░  17.4%
-TypeScript        ████░░░░░░░░░░░░░░░░░░░░  17.4%
-JavaScript        ████░░░░░░░░░░░░░░░░░░░░  17.4%
-C++               ████░░░░░░░░░░░░░░░░░░░░  17.4%
-HTML              ██░░░░░░░░░░░░░░░░░░░░░░   8.7%
-TeX               █░░░░░░░░░░░░░░░░░░░░░░░   4.3%
+Python            █████░░░░░░░░░░░░░░░░░░░  20.0%
+C++               █████░░░░░░░░░░░░░░░░░░░  20.0%
+JavaScript        ████░░░░░░░░░░░░░░░░░░░░  15.0%
+TypeScript        ██░░░░░░░░░░░░░░░░░░░░░░  10.0%
+HTML              ██░░░░░░░░░░░░░░░░░░░░░░  10.0%
+TeX               █░░░░░░░░░░░░░░░░░░░░░░░   5.0%
 ```
 
 ### `$ github --top-repos`
@@ -66,24 +66,24 @@ TeX               █░░░░░░░░░░░░░░░░░░░�
 ╠══════════════════════╬══════════════════╬═══════╬══════════════════════════════════════════════╣
 ║ Relay                ║ Go               ║ ★ 5   ║ Relay is a terminal-native download manager  ║
 ║ regrip               ║ Python           ║ ★ 1   ║ Catch breaking MCP tool changes before they  ║
-║ Kronos               ║ TypeScript       ║ ★ 1   ║ Kronos : Light weight task orchestrator      ║
 ║ nn-from-zero         ║ Jupyter Notebook ║ ★ 1   ║ Build a Neural Network from scratch in Pytho ║
 ║ Paraspandey-debugs   ║ Python           ║ ★ 0   ║ Config files for my GitHub profile.          ║
 ║ MedTour              ║ TypeScript       ║ ★ 0   ║                                              ║
+║ pothole-detector-sit ║ HTML             ║ ★ 0   ║ Automated road surface pothole detection & i ║
 ╚══════════════════════╩══════════════════╩═══════╩══════════════════════════════════════════════╝
 ```
 
 ### `$ github --activity`
 
 ```text
-616 contributions in the last year
+545 contributions in the last year
 
-Sun ·▓·▒▒··········░░·░░▓·······░░···░·░··░░······░······
-Mon ···░·░········░·····░░░······░·················░·░░· 
-Tue ···░·░········░·░·········░··░·░···░▒····░·····░░··· 
-Wed ······░·······░░·····░····░·░░█····░·░·░·░·········· 
-Thu ··░░░░········░░··█░·········▒░····▒░▒···░░····░░░▓█ 
-Fri ··▓▒·░··░·····░░···▓░········░░··░·░▒·············░▓ 
+Sun ·▓·▓▒··········░░·░░▓·······░····░·░··░░············░
+Mon ···░··········░·····░░░······░·················░·░░· 
+Tue ···░··········░·░·········░····░···░▒····░·····░···· 
+Wed ······░·······░░·····░····░··░·····▒·░·░·░·········· 
+Thu ··░░░░········░░··█░·········░·····▒░▒···░░····░░░██ 
+Fri ··▓▒·░··░·····░░···▓░·········░··░·░▒·············░█ 
 Sat ··▒░·····░·░··▒░··░░···········░░·░···░·······░··▒░▒ 
 ```
 
@@ -96,4 +96,4 @@ Sat ··▒░·····░·░··▒░··░░···········░░
 [work email]     paraspandey806@gmail.com
 ```
 
-<sub>auto-generated from the GitHub API · 2026-11-29 05:02 UTC</sub>
+<sub>auto-generated from the GitHub API · 2026-11-29 19:49 UTC</sub>
