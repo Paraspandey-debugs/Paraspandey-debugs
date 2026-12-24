@@ -42,7 +42,7 @@ $ cat about.txt
 ```text
 ┌───────────────────┬───────────────────┐
 │ repos       40    │ followers   15    │
-│ stars       7     │ following   15    │
+│ stars       7     │ following   16    │
 │ on GitHub   2.4y  │ updated  12-24    │
 └───────────────────┴───────────────────┘
 ```
@@ -96,4 +96,4 @@ Sat ░·····░·░··▒░··░░···········░░·░·
 [work email]     paraspandey806@gmail.com
 ```
 
-<sub>auto-generated from the GitHub API · 2026-12-24 04:33 UTC</sub>
+<sub>auto-generated from the GitHub API · 2026-12-24 18:11 UTC</sub>
